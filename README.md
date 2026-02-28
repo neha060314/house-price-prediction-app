@@ -11,7 +11,7 @@ This project demonstrates the complete ML pipeline:
 ---
 
 ## 🚀 Live Demo
-(Will be added after deployment)
+https://house-price-predictor-application.streamlit.app/
 
 ---
 
